@@ -4,11 +4,11 @@ Recruit players, plan dungeon runs and browse raid encounters in World of Warcra
 
 ## Install
 
-If you used LFGTrace, remove its `LFGTrace` folder from AddOns before installing Dungeon Trace. The new dashboard starts with fresh preferences, group history, raid templates and daily Real tracking. If you already use Dungeon Trace 1.0.3, your settings and history carry over.
+Dungeon Trace 1.3.0 includes **Aez BiS 1.0**. Updating keeps your settings, run history, raid plans and daily Real records.
 
-Choose **Install** beside Dungeon Trace in [AezCore Forever 2.0](https://github.com/Aezaris/AezCoreForever/releases/latest). To skip the optional BiS marker, clear the marker checkbox before confirming.
+In [AezCore Forever](https://github.com/Aezaris/AezCoreForever/releases/latest), update the app to **2.2.0** or later, then choose **Install** or **Update** beside Dungeon Trace.
 
-For a manual installation, download the Forever ZIP from this repository's Releases page. Extract the `DungeonTrace` folder into `_forever_\Interface\AddOns` and type `/reload` in-game. WoW can stay open.
+For a manual installation, download the [latest Forever ZIP](https://github.com/Aezaris/DungeonTrace/releases/latest). Extract the ZIP into `_forever_\Interface\AddOns` and type `/reload` in-game. WoW can stay open.
 
 ## Get started
 
@@ -19,10 +19,10 @@ Left-click the white gate with crimson accents on your minimap or type `/dt` or 
 - **Whispers** shows recent messages and a sender's last known zone. Select **Location** to check for an update.
 - **Guide** shows dungeon quests, raid encounters, loot, maps, weekly objectives and Real rewards.
 
-## Optional preset comparisons
+## Gear comparisons
 
-Install [Forever Leveling BiS](https://www.curseforge.com/wow/addons/forever-leveling-bis) separately for equipment comparisons. The Dungeon Trace ZIP includes an optional `ForeverLevelingBiS_Dev` folder containing only a manifest. **Its presence exposes Forever Leveling BiS development functions to all addons, even if unchecked in WoW.**
+Party gear scores, talent recommendations, item levels and dungeon loot comparisons work with Dungeon Trace alone. Gear data updates come with new Dungeon Trace releases.
 
-Extract this folder beside `DungeonTrace` only if you want this integration. Keep any existing copy. To opt out, omit this folder or remove only the marker you installed and type `/reload`.
+In **Settings**, choose Pre-raid or Raid Tier 1, with or without PvP items. **Count enchants in party scores** is off by default. Turn it on to include permanent enchants in party inspections.
 
-See [supported Forever Leveling BiS releases](https://github.com/Aezaris/AezCoreForever/blob/main/BiS.md).
+For [optional Armory reports](https://github.com/Aezaris/AezCoreForever#optional-dungeon-trace-gear-reports), use AezCore Forever 2.2.0 or later. Published reports compare base gear only.
