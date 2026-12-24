@@ -4,7 +4,7 @@ Recruit players, plan dungeon runs and browse raid encounters in World of Warcra
 
 ## Install
 
-Dungeon Trace 1.3.0 includes **Aez BiS 1.0**. Updating keeps your settings, run history, raid plans and daily Real records.
+Dungeon Trace 1.4.0 includes **Aez BiS 1.0**. Updating keeps your settings, run history, raid plans and daily Real records.
 
 In [AezCore Forever](https://github.com/Aezaris/AezCoreForever/releases/latest), update the app to **2.2.0** or later, then choose **Install** or **Update** beside Dungeon Trace.
 
@@ -18,6 +18,12 @@ Left-click the white gate with crimson accents on your minimap or type `/dt` or 
 - **Raid Recruit** lets you find raid members and manage groups.
 - **Whispers** shows recent messages and a sender's last known zone. Select **Location** to check for an update.
 - **Guide** shows dungeon quests, raid encounters, loot, maps, weekly objectives and Real rewards.
+
+## Filter boss loot
+
+Open **Guide → Dungeon → Bosses** or **Guide → Raids → Bosses & Rewards**. Select the **Equippable** helm for gear your character can wear, including lighter armor. Select the **All Loot** chest to see every drop. Both buttons show counts for the selected boss or reward source.
+
+Both guides start on **All Loot** and remember your last choice. You can switch without losing your boss selection or raid search. Items with missing details stay in **All Loot**. When the game can’t report weapon training, the guide uses class and level rules.
 
 ## Gear comparisons
 
